@@ -1,8 +1,8 @@
 /* 離線遊玩：由 site.py 自動產生，請不要手動修改清單 */
 const FILES={
 "index.html": [
-"313aec3b91",
-2362078
+"342815c7d2",
+2361231
 ],
 "app.webmanifest": [
 "525e5bd6d2",
@@ -25,56 +25,56 @@ const FILES={
 232060
 ],
 "anim/big_beetle_standing.webp": [
-"4cbd38db95",
-621302
+"6556456920",
+507024
 ],
 "anim/butterfly.webp": [
-"4c23d93c33",
-431188
+"296fb656e5",
+356704
 ],
 "anim/female_beetle.webp": [
-"3509e8bb96",
-452734
+"2f514dd401",
+389214
 ],
 "anim/firefly.webp": [
-"88a1c13a28",
-274878
+"ed2b9c3261",
+260336
 ],
 "anim/hero_adult_flying.webp": [
-"aa64f4b8b1",
-601956
+"336c593c4f",
+502930
 ],
 "anim/hero_adult_happy.webp": [
-"479f6f411a",
-786874
+"820f3153be",
+679544
 ],
 "anim/hero_adult_standing.webp": [
-"56e42f45da",
-571598
+"5b170a8109",
+495514
 ],
 "anim/hero_hatching.webp": [
-"96b3edf3cb",
-686912
+"7605b47572",
+587672
 ],
 "anim/hero_larva_curled.webp": [
-"388ab23e2f",
-512094
+"1022a28fbb",
+432616
 ],
 "anim/hero_larva_eating.webp": [
-"46d857257f",
-563002
+"4e5a0fef2b",
+496552
 ],
 "anim/hero_pupa_sleeping.webp": [
-"69c7411f45",
-466576
+"452bd18431",
+410780
 ],
 "anim/mole_peeking.webp": [
-"d06a593635",
-514742
+"d98b0bd2ca",
+462808
 ],
 "anim/worm_happy.webp": [
-"a7e6e2b54c",
-305916
+"8d52245370",
+236464
 ],
 "voice/end.mp3": [
 "c005a70e43",
