@@ -587,7 +587,7 @@ const CP={on:false,run:0,len:0,t:0,base:0,go:false,
  mute(){try{this.src?.stop()}catch(e){}this.src=null},
  sound(){this.mute();if(!this.go||!this.au||AC?.state!=='running')return;const t=this.now();if(t>=this.au.duration)return;this.src=AC.createBufferSource();this.src.buffer=this.au;this.src.connect(MG);this.src.start(0,Math.max(0,t))},
  load(){if(!this.ld){this.len=0;this.ld=(async()=>{this.buf=this.buf||new Uint8Array(FILM.size);const q=(await fetch(MOVIE+'?p=1')).body.getReader();for(;;){const {done,value}=await q.read();if(done)break;this.buf.set(value,this.len);this.len+=value.length}})();this.ld.catch(()=>{this.ld=null;if(this.on)noMovie()})}
-  if(!this.al){this.al=(async()=>{audio();const b=await(await fetch('movie.m4a')).arrayBuffer();this.au=await new Promise((y,n)=>AC.decodeAudioData(b,y,n));this.sound()})();this.al.catch(()=>this.al=null)}},
+  if(!this.al){this.al=(async()=>{audio();const b=await(await fetch('movie.mp3')).arrayBuffer();this.au=await new Promise((y,n)=>AC.decodeAudioData(b,y,n));this.sound()})();this.al.catch(()=>this.al=null)}},
  idx(){if(this.S)return this.S;let p=0;this.S=FILM.s.split(' ').map((x,i)=>{const [d,z,t,k]=x.split(',');p+=parseInt(d,36);return{p,z:parseInt(z,36),t:parseInt(t,36)/FILM.ts,k:!!k}});return this.S},
  start(t){this.halt();const id=++this.run,S=this.idx(),q=[],g2=$('cv2').getContext('2d');this.on=true;this.t=t;this.load();let i=0,fl=false,shown=false,w0=performance.now(),from=t,dec;S.forEach((x,k)=>{if(x.k&&x.t<=t+.01)i=k});
   const fail=()=>{if(id!==this.run)return;this.halt();noMovie()};
