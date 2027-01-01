@@ -37,8 +37,8 @@ const FILES={
 389214
 ],
 "anim/firefly.webp": [
-"ed2b9c3261",
-260336
+"75774faa08",
+280344
 ],
 "anim/hero_adult_flying.webp": [
 "336c593c4f",
