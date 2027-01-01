@@ -1,8 +1,8 @@
 /* 離線遊玩：由 site.py 自動產生，請不要手動修改清單 */
 const FILES={
 "index.html": [
-"ebbeaa2374",
-2471485
+"31430fd634",
+2471155
 ],
 "app.webmanifest": [
 "525e5bd6d2",
@@ -53,8 +53,8 @@ const FILES={
 495514
 ],
 "anim/hero_hatching.webp": [
-"7605b47572",
-587672
+"c6088f68b4",
+577688
 ],
 "anim/hero_larva_curled.webp": [
 "1022a28fbb",
