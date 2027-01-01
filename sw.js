@@ -1,8 +1,8 @@
 /* 離線遊玩：由 site.py 自動產生，請不要手動修改清單 */
 const FILES={
 "index.html": [
-"a16eb58c62",
-2452887
+"49937af725",
+2456750
 ],
 "app.webmanifest": [
 "525e5bd6d2",
