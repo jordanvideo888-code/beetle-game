@@ -1,24 +1,28 @@
 /* 離線遊玩：由 site.py 自動產生，請不要手動修改清單 */
 const FILES={
 "index.html": [
-"fc0fa8dc70",
-2362074
+"313aec3b91",
+2362078
 ],
 "app.webmanifest": [
-"653542fcf7",
-447
+"525e5bd6d2",
+541
 ],
 "icon-180.png": [
-"29837efecd",
-53122
+"dbaef63fe0",
+47048
 ],
 "icon-192.png": [
-"bc63569841",
-59062
+"56e9d6b82c",
+52469
 ],
 "icon-512.png": [
-"28e448fead",
-297435
+"71efa093d6",
+249829
+],
+"icon-mask-512.png": [
+"8eb5320e2f",
+232060
 ],
 "anim/big_beetle_standing.webp": [
 "4cbd38db95",
