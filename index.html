@@ -74,7 +74,7 @@ button:focus-visible{outline:6px solid #fff;outline-offset:2px;border-radius:30p
 h2{font-size:54px;line-height:1.22;font-weight:900;letter-spacing:2px;color:#FFC42E;text-shadow:var(--o3)}p{font-size:34px;line-height:1.42;color:#5A2E10}
 .fld{display:flex;align-items:center;gap:20px;width:600px;position:relative;font-size:36px;font-weight:900;color:#5A2E10}.fld span{flex:none;width:80px;text-align:left}
 .fld input{flex:1;min-width:0;height:78px;border:5px solid #A8622C;border-radius:24px;background:#FFFDF5;color:#3B2416;font-family:inherit;font-size:36px;font-weight:700;padding:0 26px;outline:0;-webkit-user-select:text;user-select:text;-webkit-appearance:none;appearance:none}.fld input:focus{border-color:#F08C12;box-shadow:0 0 0 5px rgba(240,140,18,.28)}#lgP{padding-right:96px}
-#lgE{position:absolute;right:10px;top:8px;width:72px;height:64px}#lgE svg{width:52px;height:52px;display:block;margin:6px 10px}#lgE .sl{display:none}#lgE[aria-pressed=false] .sl{display:block}
+#lgE{display:none;position:absolute;right:10px;top:8px;width:72px;height:64px}#lgE svg{width:52px;height:52px;display:block;margin:6px 10px}#lgE .sl{display:none}#lgE[aria-pressed=false] .sl{display:block}
 #lgR{display:flex;align-items:center;gap:16px;width:500px;height:62px;margin-left:100px;font-size:32px;font-weight:900;color:#6B340F;text-align:left}#lgR i{flex:none;width:48px;height:48px;border:5px solid #A8622C;border-radius:14px;background:#FFFDF5;position:relative}#lgR[aria-checked=true] i{background:#5DB52C;border-color:#3C8A17}#lgR[aria-checked=true] i::after{content:'';position:absolute;left:12px;top:2px;width:10px;height:22px;border:solid #fff;border-width:0 7px 7px 0;transform:rotate(42deg)}
 #login .in{gap:16px}#login #lgM{min-height:38px;margin:0;font-size:28px;line-height:38px;color:#C2331C;font-weight:900}#login #lgM:empty{min-height:0;height:0;margin-top:-16px}
 .dim{background:rgba(30,16,8,.62)}
@@ -664,12 +664,12 @@ let mvBack=null,mvT=0,mvOn=false,mvOpen=false,mvHint='';
 function hint(m){mvHint=m;$('tapS').innerHTML=m?`<span>${tr(m==='sound'?'點一下，打開聲音':'點一下，開始看動畫')}</span>`:'';$('tapS').classList.toggle('on',!!m)}
 /* 登入：每次打開遊戲先登入。這只是入口畫面，帳密寫在網頁裡，不是真正的保護 */
 const ACC={u:'jordan105',p:'jordan105'};
-function login(next){P=[];L=null;musicOn=false;setBg('bg_start_night');let keep=true;try{keep=localStorage.getItem('xj-login')!=='0'}catch(e){}
+function login(next){P=[];L=null;musicOn=false;setBg('bg_start_night');/* 預設空白；自己登入過又勾「記住」的裝置才會帶出 */let keep=false;try{keep=localStorage.getItem('xj-login2')==='1';localStorage.removeItem('xj-login')}catch(e){}
  const U=$('lgU'),W=$('lgP'),M=$('lgM'),eye=v=>{W.type=v?'text':'password';$('lgE').setAttribute('aria-pressed',v);$('lgE').setAttribute('aria-label',v?'隱藏密碼':'顯示密碼')},rem=()=>$('lgR').getAttribute('aria-checked')==='true';
  U.value=keep?ACC.u:'';W.value=keep?ACC.p:'';M.textContent='';eye(false);$('lgR').setAttribute('aria-checked',keep);
  $('lgE').innerHTML='<svg viewBox="0 0 52 52" fill="none" stroke="#7A3A10" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26S12 11 26 11S48 26 48 26S40 41 26 41S4 26 4 26Z"/><circle cx="26" cy="26" r="7.5" fill="#7A3A10"/><path class="sl" d="M9 45L43 7" stroke="#C2331C" stroke-width="5.5"/></svg>';
  const go=()=>{if(scr!=='login')return;if(U.value.trim().toLowerCase()!==ACC.u||W.value!==ACC.p){sfx.hurt?.();M.textContent=tr(!U.value.trim()||!W.value?'請輸入帳號和密碼':'帳號或密碼不對，再試一次');return}
-  U.blur();W.blur();try{localStorage.setItem('xj-login',rem()?'1':'0');sessionStorage.setItem('xj-in','1')}catch(e){}if(!rem())U.value=W.value='';full();if(upd){location.reload();return}next()};
+  U.blur();W.blur();try{localStorage.setItem('xj-login2',rem()?'1':'0');sessionStorage.setItem('xj-in','1')}catch(e){}if(!rem())U.value=W.value='';full();if(upd){location.reload();return}next()};
  $('lgE').onclick=()=>eye(W.type==='password');$('lgR').onclick=()=>$('lgR').setAttribute('aria-checked',!rem());$('lgGo').onclick=go;$('lgF').onsubmit=e=>{e.preventDefault();go()};U.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();W.focus()}};W.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go()}};U.oninput=W.oninput=()=>M.textContent='';
  show('login')}
 /* 打開遊戲：先出現動畫封面和播放鈕，按下去就能有聲播放 */
