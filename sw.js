@@ -1,8 +1,8 @@
 /* 離線遊玩：由 site.py 自動產生，請不要手動修改清單 */
 const FILES={
 "index.html": [
-"c8649e3461",
-2530861
+"6213c2dc04",
+2722384
 ],
 "app.webmanifest": [
 "525e5bd6d2",
@@ -75,6 +75,190 @@ const FILES={
 "anim/worm_happy.webp": [
 "8d52245370",
 236464
+],
+"voice/en/end.mp3": [
+"bca0c1ec23",
+51661
+],
+"voice/en/fact1.mp3": [
+"f2fba67eaa",
+47900
+],
+"voice/en/fact10.mp3": [
+"2a33ee126d",
+65036
+],
+"voice/en/fact2.mp3": [
+"04ca50886a",
+51035
+],
+"voice/en/fact3.mp3": [
+"76d06eebe4",
+54587
+],
+"voice/en/fact4.mp3": [
+"d1c136463b",
+43302
+],
+"voice/en/fact5.mp3": [
+"a1fc311d72",
+48109
+],
+"voice/en/fact6.mp3": [
+"c0c69c3423",
+50826
+],
+"voice/en/fact7.mp3": [
+"955f7a5cfc",
+50826
+],
+"voice/en/fact8.mp3": [
+"ccca21a1b3",
+56886
+],
+"voice/en/fact9.mp3": [
+"f69ce58b71",
+55841
+],
+"voice/en/grow.mp3": [
+"ef9446fd4a",
+21777
+],
+"voice/en/help.mp3": [
+"6d8f0d765e",
+102861
+],
+"voice/en/how1.mp3": [
+"aaf3da4eec",
+31390
+],
+"voice/en/how10.mp3": [
+"aa43f3d74b",
+35779
+],
+"voice/en/how2.mp3": [
+"4c5a5070ea",
+47900
+],
+"voice/en/how3.mp3": [
+"1b255107a9",
+41839
+],
+"voice/en/how4.mp3": [
+"2af52781d2",
+36197
+],
+"voice/en/how5.mp3": [
+"bd2b1c2639",
+43511
+],
+"voice/en/how6.mp3": [
+"c6e7278733",
+42884
+],
+"voice/en/how7.mp3": [
+"f973aa6a9f",
+44556
+],
+"voice/en/how8.mp3": [
+"105e2cff8d",
+39959
+],
+"voice/en/how9.mp3": [
+"884dec3e50",
+38496
+],
+"voice/en/lock.mp3": [
+"8d1e26102d",
+26166
+],
+"voice/en/skin.mp3": [
+"0f4541643e",
+27002
+],
+"voice/en/slow.mp3": [
+"b5334c702a",
+15926
+],
+"voice/en/tip1.mp3": [
+"37eccc8d91",
+23867
+],
+"voice/en/tip10.mp3": [
+"2e98c32697",
+39959
+],
+"voice/en/tip2.mp3": [
+"2fecda76ee",
+21777
+],
+"voice/en/tip3.mp3": [
+"14d1f91dc4",
+19897
+],
+"voice/en/tip4.mp3": [
+"e4486672e0",
+25957
+],
+"voice/en/tip5.mp3": [
+"044e1c39fd",
+41213
+],
+"voice/en/tip6.mp3": [
+"193e23697f",
+24912
+],
+"voice/en/tip7.mp3": [
+"ad6ee08b02",
+28256
+],
+"voice/en/tip8.mp3": [
+"e2e725cc13",
+25121
+],
+"voice/en/tip9.mp3": [
+"d8f3202735",
+27002
+],
+"voice/en/win1.mp3": [
+"d887405cca",
+15090
+],
+"voice/en/win10.mp3": [
+"340b1bf07e",
+16762
+],
+"voice/en/win2.mp3": [
+"af8aba823a",
+20941
+],
+"voice/en/win3.mp3": [
+"1e85a9c0b4",
+20733
+],
+"voice/en/win4.mp3": [
+"f11ce87f31",
+15717
+],
+"voice/en/win5.mp3": [
+"1fac9b6396",
+22613
+],
+"voice/en/win6.mp3": [
+"b5983e1413",
+14045
+],
+"voice/en/win7.mp3": [
+"9419821cce",
+19270
+],
+"voice/en/win8.mp3": [
+"4107aa1c24",
+15299
+],
+"voice/en/win9.mp3": [
+"015a99bc10",
+20315
 ],
 "voice/end.mp3": [
 "c005a70e43",
